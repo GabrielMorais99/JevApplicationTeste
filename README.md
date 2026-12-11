@@ -1,5 +1,7 @@
 # JevApplicationTeste
 
+[![CI](https://github.com/GabrielMorais99/JevApplicationTeste/actions/workflows/build.yml/badge.svg)](https://github.com/GabrielMorais99/JevApplicationTeste/actions/workflows/build.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 Laboratório em C# / ASP.NET Core (.NET 10) para aprender integração HTTP com o Jev da TypeSafe AI. Classifica a descrição de um chamado e sugere equipe e prioridade. Não encaminha chamados de verdade.
 
 ## 1. Rodar primeiro, sem chave

@@ -3,7 +3,7 @@ using System.ComponentModel.DataAnnotations;
 namespace JevApplicationTeste.Api.Models;
 
 public sealed record ClassificarRequest(
-    [property: Required, StringLength(5000, MinimumLength = 10)] string Descricao);
+    [Required, StringLength(5000, MinimumLength = 10)] string Descricao);
 
 public sealed record Decisao(string Opcao, double Confianca, Dictionary<string, double> Probabilidades);
 public sealed record ClassificarResponse(string Modo, string Modelo, Decisao Categoria,
